@@ -6,16 +6,16 @@ const CartButton = ({ food }) => {
   const [inCart, setIncart] = useState(false);
   const { addToCart } = use(CartContext);
 
-  const handleadd2Cart = () => {
+  const handleAdd2Cart = () => {
     addToCart(food);
     setIncart(true);
   };
 
   return (
     <button
-      onClick={handleadd2Cart}
+      onClick={handleAdd2Cart}
       disabled={inCart}
-      className="flex-1 bg-blue-600 text-white py-2 rounded-lg hover:bg-blue-700 disabled:bg-gray-100 disabled:text-gray-400 cursor-pointer"
+      className="flex-1 bg-blue-600 text-white py-2 rounded-lg hover:bg-blue-700 disabled:bg-gray-500 disabled:text-gray-100 cursor-pointer"
     >
       {inCart ? "Added" : "Add to Cart"}
     </button>

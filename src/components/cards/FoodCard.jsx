@@ -28,7 +28,7 @@ const FoodCard = ({ food }) => {
 
           <Link
             href={`/foods/${id}`}
-            className="flex-1 border border-gray-300 text-black text-center py-2 rounded-lg hover:bg-gray-100"
+            className="flex-1 bg-gray-300 border-2 border-gray-600 text-black text-center py-2 rounded-lg hover:bg-gray-100"
           >
             View Details
           </Link>
